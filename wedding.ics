@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Wedding Invitation//AR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:mohamed-d-20261203@wedding-invitation
+DTSTAMP:20261128T200000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:كتب كتاب وفرح محمد وD
+LOCATION:قاعة فيلا جاردن\, شارع ٢٥\, الوراق
+URL:https://maps.app.goo.gl/PvNxYs8RcSTEmxak7
+END:VEVENT
+END:VCALENDAR
